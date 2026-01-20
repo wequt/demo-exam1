@@ -61,7 +61,7 @@
                         <p>{{$tour->cost}} &#8381;</p>
                         @auth
                             <a class="flex bg-slate-400 h-6 items-center justify-center
-                             hover:bg-slate-500" href="{{route('orders.create')}}">Забронировать</a>
+                             hover:bg-slate-500" href="{{route('orders.create', $tour->id)}}">Забронировать</a>
                         @endauth
                     </div>
                     @endforeach
