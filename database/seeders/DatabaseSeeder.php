@@ -25,7 +25,7 @@ class DatabaseSeeder extends Seeder
         // ]);
         DB::table('tours')->insert(
             [
-                'image'=>'/images/tour3.jpg',
+                'image'=>'resources/images/tour3.jpg',
                 'title'=>'Холзан - питомник хищных птиц (г.Сысерть)',
                 'date'=>'2025.08.09.',
                 'cost'=>2100
@@ -33,7 +33,7 @@ class DatabaseSeeder extends Seeder
         );
         DB::table('tours')->insert(
             [
-                'image'=>'/images/tour4.jpg',
+                'image'=>'resources/images/tour4.jpg',
                 'title'=>'Обзорная экскурсия по Челябинску',
                 'date'=>'2025.07.01.',
                 'cost'=>650
