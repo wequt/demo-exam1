@@ -6,6 +6,7 @@ use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -38,5 +39,15 @@ class DatabaseSeeder extends Seeder
                 'cost'=>650
             ]
         );
+        User::insert([
+            'name'=> 'admin',
+            'lastname'=> 'admin',
+            'middlename'=> 'admin',
+            'tel'=> '89999999999',
+            'login'=> 'admin',
+            'email'=> 'admin@mail.com',
+            'password' => Hash::make('administrator'),
+            'role' => 'admin'
+        ]);
     }
 }
